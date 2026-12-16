@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Sharanya DS</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html" class="logo">Sharanya DS</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="certificates.html">Certificates</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><button id="theme-toggle">Dark Mode</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1>Projects Gallery</h1>
+      <div class="filter-btns">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web App</button>
+        <button class="filter-btn" data-filter="ai">AI & Healthcare</button>
+        <button class="filter-btn" data-filter="innovation">Innovation</button>
+      </div>
+
+      <div class="grid">
+        <article class="card project-card" data-category="web">
+          <img src="images/ginkgo.png" alt="GinkGO Productivity Website" />
+          <h3>GinkGO – Self-Help & Productivity</h3>
+          <p>
+            Web platform featuring lockable digital journals, an interactive 21-Day Habit Challenge
+            badge system, daily streak tracking, and Vercel deployment.
+          </p>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Vercel</span>
+        </article>
+
+        <article class="card project-card" data-category="ai">
+          <img src="images/care4all.png" alt="Care4All Emergency Healthcare Platform" />
+          <h3>Care4All – AI Emergency Healthcare</h3>
+          <p>
+            Emergency blood donor matching system with voice-based request input, Leaflet.js map
+            navigation, and real-time donor availability. Built at Hack-Olympic 2026.
+          </p>
+          <span class="tag">Node.js</span>
+          <span class="tag">Express.js</span>
+          <span class="tag">MongoDB</span>
+          <span class="tag">Leaflet.js</span>
+        </article>
+
+        <article class="card project-card" data-category="innovation">
+          <img src="images/profile.png" alt="SkillSprint VTU VRIF" />
+          <h3>SkillSprint – SamShoDhana (VTU VRIF)</h3>
+          <p>
+            Leading a 5-member team designing scalable tech solutions for rural MSME challenges
+            under VTU's statewide innovation program.
+          </p>
+          <span class="tag">Research</span>
+          <span class="tag">Solution Design</span>
+          <span class="tag">Team Lead</span>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Sharanya DS | <span id="live-clock"></span></p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
